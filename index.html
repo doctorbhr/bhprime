@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sua empresa fácil de encontrar no Google e no WhatsApp</title>
+<meta name="description" content="Cuidamos do perfil no Google, do WhatsApp, do site e dos anúncios para a sua empresa ser encontrada por quem procura por perto. Faça a avaliação grátis em 1 minuto.">
+<meta property="og:title" content="Sua empresa fácil de encontrar no Google e no WhatsApp">
+<meta property="og:description" content="Perfil no Google, WhatsApp Business, site e anúncios locais. Avaliação grátis em 1 minuto.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<script src="config.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #F3F6F4; --ink: #12231F; --muted: #4A5E58; --line: #C9D6D0; --panel: #FFFFFF;
+  --accent: #1F4FD8; --accent-ink: #FFFFFF; --hl: #FFD84D; --ok: #0F7A4F; --bad: #B3261E; --wa: #128C4A;
+  --display: "Bricolage Grotesque", "Trebuchet MS", "Segoe UI", sans-serif;
+  --body: "Public Sans", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { color-scheme: dark; --bg: #0E1916; --ink: #E5EEEA; --muted: #9DB2AB; --line: #2A3B36; --panel: #15231F; --accent: #8DA2FF; --accent-ink: #0A1030; --ok: #7FE0AE; --bad: #FF8A80; --wa: #2FB36B; }
+}
+:root[data-theme="dark"] { color-scheme: dark; --bg: #0E1916; --ink: #E5EEEA; --muted: #9DB2AB; --line: #2A3B36; --panel: #15231F; --accent: #8DA2FF; --accent-ink: #0A1030; --ok: #7FE0AE; --bad: #FF8A80; --wa: #2FB36B; }
+html { scroll-padding-top: env(safe-area-inset-top, 0px); scroll-behavior: smooth; }
+*, *::before, *::after { box-sizing: inherit; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.6; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+header.top { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0; }
+.brand { font-family: var(--display); font-weight: 800; font-size: 1.3rem; letter-spacing: -0.02em; }
+.btn { font: inherit; font-weight: 700; min-height: 46px; padding: 0 22px; border-radius: 10px; border: 2px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.btn.wa { background: var(--wa); border-color: var(--wa); color: #fff; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn[aria-disabled="true"] { opacity: 0.5; pointer-events: none; }
+.hero { padding: 36px 0 28px; }
+h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2.2rem, 6vw + 0.4rem, 3.8rem); line-height: 1.03; letter-spacing: -0.03em; margin: 0 0 16px; max-width: 18ch; }
+h1 .mk { background: linear-gradient(transparent 60%, var(--hl) 60%, var(--hl) 92%, transparent 92%); padding: 0 6px; color: var(--ink); }
+.hero p { font-size: 1.15rem; color: var(--muted); max-width: 52ch; margin: 0 0 22px; }
+h2 { font-family: var(--display); font-weight: 800; font-size: clamp(1.5rem, 3vw + 0.5rem, 2.1rem); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 8px; }
+section { padding: 36px 0; }
+.lede { color: var(--muted); max-width: 62ch; margin: 0 0 22px; }
+.card { background: var(--panel); border: 1.5px solid var(--line); border-radius: 14px; padding: 22px; }
+.quiz .q { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.quiz .q b { display: block; font-weight: 600; margin-bottom: 8px; }
+.opts { display: flex; gap: 8px; }
+.opts label { cursor: pointer; }
+.opts input { position: absolute; opacity: 0; pointer-events: none; }
+.opts span { display: inline-block; padding: 8px 20px; border: 2px solid var(--line); border-radius: 999px; font-weight: 700; background: var(--bg); }
+.opts input:checked + span.sim { border-color: var(--ok); color: var(--ok); }
+.opts input:checked + span.nao { border-color: var(--bad); color: var(--bad); }
+.opts input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+.f { display: block; margin: 18px 0 0; }
+.f span { display: block; font-weight: 600; margin-bottom: 6px; }
+.f input { width: 100%; max-width: 420px; font: inherit; font-size: 1rem; color: var(--ink); background: var(--bg); border: 1.5px solid var(--line); border-radius: 10px; padding: 11px 14px; min-height: 46px; }
+.result { margin-top: 20px; padding: 18px; border-radius: 12px; background: var(--bg); border: 1.5px solid var(--line); }
+.result ul { margin: 8px 0 14px; padding-left: 20px; }
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.pack { display: flex; flex-direction: column; gap: 10px; }
+.pack h3 { font-family: var(--display); font-size: 1.3rem; margin: 0; }
+.pack .res { color: var(--muted); margin: 0; }
+.pack ul { margin: 0; padding-left: 20px; font-size: 0.95rem; flex: 1; }
+.pack ul li + li { margin-top: 4px; }
+.price { font-family: var(--display); font-weight: 800; font-size: 1.25rem; }
+.price small { display: block; font-family: var(--body); font-weight: 500; color: var(--muted); font-size: 0.85rem; }
+.pack.best { border: 2.5px solid var(--accent); }
+.steps { counter-reset: s; display: grid; gap: 14px; padding: 0; list-style: none; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: start; }
+.steps li::before { content: counter(s); background: var(--hl); color: #1A1A12; font-family: var(--display); font-weight: 800; width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.steps b { display: block; }
+.steps span { color: var(--muted); }
+details { border-top: 1.5px solid var(--line); padding: 14px 0; } details:last-of-type { border-bottom: 1.5px solid var(--line); }
+summary { cursor: pointer; font-weight: 700; } details p { margin: 8px 0 0; color: var(--muted); max-width: 66ch; }
+.note { color: var(--muted); font-size: 0.92rem; max-width: 70ch; }
+footer { padding: 30px 0 90px; color: var(--muted); font-size: 0.92rem; border-top: 1.5px solid var(--line); }
+.fab { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 5; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span class="brand" id="marca"></span>
+    <a class="btn wa cta" id="cta-top" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </header>
+
+  <div class="hero">
+    <h1>Sua empresa <span class="mk">fácil de achar</span> no Google e no WhatsApp</h1>
+    <p>Cuidamos do perfil no Google, do WhatsApp, do site e dos anúncios para quem procura por perto encontrar a sua empresa e chamar com um toque.</p>
+    <p>
+      <a class="btn primary" href="#avaliacao">Fazer a avaliação grátis (1 minuto)</a>
+      <a class="btn wa cta" id="cta-hero" target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </p>
+    <p class="note" id="local"></p>
+  </div>
+
+  <section id="avaliacao">
+    <h2>Veja o que falta na sua empresa</h2>
+    <p class="lede">Responda com sinceridade. A avaliação é feita aqui, no seu aparelho, e nada é enviado para ninguém.</p>
+    <div class="card quiz" id="quiz"></div>
+    <div class="result" id="resultado" hidden></div>
+  </section>
+
+  <section id="servicos">
+    <h2>O que fazemos</h2>
+    <p class="lede">Você pode contratar cada serviço separado ou tudo junto. As contas e os acessos ficam sempre em nome da sua empresa.</p>
+    <div class="grid" id="pacotes"></div>
+    <p class="note" style="margin-top:16px">Verba de anúncios e custos de domínio e hospedagem não estão inclusos nos valores. Veja as perguntas frequentes abaixo.</p>
+  </section>
+
+  <section id="como">
+    <h2>Como funciona</h2>
+    <ol class="steps">
+      <li><div><b>Conversa e diagnóstico</b><span>Você conta o que a empresa faz e vemos juntos como ela aparece hoje.</span></div></li>
+      <li><div><b>Proposta clara</b><span>Você recebe por escrito o que será feito, o que precisamos de você e os valores.</span></div></li>
+      <li><div><b>Execução</b><span>Configuramos o que foi combinado e mostramos cada etapa.</span></div></li>
+      <li><div><b>Entrega e acompanhamento</b><span>Entregamos os acessos, ensinamos o básico e combinamos como acompanhar.</span></div></li>
+    </ol>
+  </section>
+
+  <section id="faq">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>As contas ficam no meu nome?</summary><p>Sim. O perfil do Google, a conta de anúncios e o domínio do site ficam em nome da sua empresa. Você recebe todos os acessos.</p></details>
+    <details><summary>Vocês garantem que vou aparecer em primeiro no Google?</summary><p>Não. Ninguém pode garantir posição no Google nem um número de clientes. Fazemos o que está ao nosso alcance: um perfil completo e correto, contato fácil e anúncios bem configurados. Os resultados dependem de vários fatores, como concorrência e região.</p></details>
+    <details><summary>Quanto vou gastar em anúncios?</summary><p>O valor da verba é decidido por você e pago diretamente à plataforma de anúncios. O nosso valor é pelo trabalho de configurar e acompanhar a campanha.</p></details>
+    <details><summary>Preciso ter site?</summary><p>Não é obrigatório. Muitas empresas começam só com o perfil no Google e o WhatsApp. O site ajuda a passar mais confiança e a aparecer em mais buscas.</p></details>
+    <details><summary>E se eu já tiver perfil, site ou redes sociais?</summary><p>Fazemos uma revisão e ajustamos o que for necessário. Você só contrata o que ainda falta.</p></details>
+    <details><summary>Como é o pagamento?</summary><p>Combinamos na proposta, antes de começar. Você sabe o que vai pagar e o que está incluso.</p></details>
+  </section>
+
+  <footer>
+    <p><b id="nome-rodape"></b> <span id="contato"></span></p>
+    <p id="pagar" hidden>Já combinamos? <a id="link-pagar" target="_blank" rel="noopener">Pagar online</a></p>
+    <p>Esta página não coleta dados. Ao clicar nos botões de WhatsApp, você abre uma conversa com a mensagem já escrita e decide se envia.</p>
+  </footer>
+</div>
+<a class="btn wa fab cta" id="cta-fab" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+(function () {
+  "use strict";
+  var C = window.OFERTAS || {};
+  var $ = function (id) { return document.getElementById(id); };
+  function h(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  var numero = String(C.whatsapp || "").replace(/\D/g, "");
+  var zapOk = numero.length >= 12 && numero.length <= 13 && numero !== "5500000000000";
+  function wa(texto) { return zapOk ? "https://wa.me/" + numero + "?text=" + encodeURIComponent(texto) : null; }
+  var nome = (C.nome && C.nome !== "SEU NOME OU AGÊNCIA") ? C.nome : "";
+  $("marca").textContent = nome || "Presença digital";
+  $("nome-rodape").textContent = nome; document.title = nome ? "Presença digital para empresas locais | " + nome : document.title;
+  if (C.cidade) $("local").textContent = "Atendemos " + C.cidade + ".";
+  var contato = []; if (C.email) contato.push(C.email); $("contato").textContent = contato.join(" · ");
+  if (/^https:\/\//.test(C.linkPagamento || "")) { $("pagar").hidden = false; $("link-pagar").href = C.linkPagamento; }
+
+  var SERV = {
+    google: { nome: "Presença no Google", res: "Seu perfil completo no Google e no Maps", inclui: ["Criar ou assumir o Perfil da Empresa", "Endereço, telefone, horários e descrição conferidos", "Fotos reais da empresa", "Link do WhatsApp e do site", "Como pedir e responder avaliações"] },
+    whats: { nome: "WhatsApp Business", res: "Atendimento organizado, do jeito que o cliente gosta", inclui: ["Perfil comercial preenchido", "Catálogo de produtos ou serviços", "Mensagem de saudação e de ausência", "Respostas rápidas", "Link e QR code para chamar com um toque"] },
+    site: { nome: "Site de uma página", res: "Simples, rápido e feito para o celular", inclui: ["Serviços, contato, mapa e botão de WhatsApp", "Visual com a sua marca", "Conexão segura (HTTPS)", "Ligado ao seu perfil do Google"] },
+    anuncios: { nome: "Anúncios locais", res: "Para quem procura por perto", inclui: ["Objetivo e orçamento definidos com você", "Conta de anúncios em nome da sua empresa", "Campanha local com anúncios escritos", "Medição de ligações e cliques no WhatsApp", "Relatório mensal"] },
+    completo: { nome: "Pacote completo", res: "Google, WhatsApp, site e anúncios juntos", inclui: ["Tudo dos quatro serviços", "Um só responsável por tudo", "Acompanhamento combinado na proposta"] }
+  };
+  var ORDEM = ["google", "whats", "site", "anuncios", "completo"];
+  function brl(n) { return n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }); }
+  function nn(v) { var n = Number(String(v == null ? "" : v).replace(",", ".")); return Number.isFinite(n) && n > 0 ? n : 0; }
+
+  /* Pacotes */
+  var grid = $("pacotes");
+  ORDEM.forEach(function (s) {
+    var d = SERV[s], c = h("div", "card pack" + (s === "completo" ? " best" : ""));
+    c.appendChild(h("h3", null, d.nome)); c.appendChild(h("p", "res", d.res));
+    var ul = h("ul"); d.inclui.forEach(function (x) { ul.appendChild(h("li", null, x)); }); c.appendChild(ul);
+    var p = (C.precos || {})[s] || {}, u = nn(p.u), m = nn(p.m), pr = h("div", "price");
+    if (u || m) { if (u) pr.appendChild(document.createTextNode(brl(u))); if (u && m) pr.appendChild(document.createTextNode(" + ")); if (m) pr.appendChild(document.createTextNode(brl(m) + "/mês")); pr.appendChild(h("small", null, (u ? "pagamento único" : "") + (u && m ? " e " : "") + (m ? "mensalidade" : ""))); }
+    else pr.textContent = "Peça um orçamento";
+    c.appendChild(pr);
+    var a = h("a", "btn wa cta", "Quero este"); a.target = "_blank"; a.rel = "noopener"; a.dataset.msg = "Olá! Tenho interesse no serviço \"" + d.nome + "\". Podemos conversar?"; c.appendChild(a); grid.appendChild(c);
+  });
+
+  /* Avaliação */
+  var Q = [
+    { t: "Se você buscar o nome da sua empresa no Google, aparece um perfil com endereço, telefone e horário?", s: "google", g: "Perfil do Google incompleto ou inexistente" },
+    { t: "Você gerencia esse perfil no Google?", s: "google", g: "Perfil do Google sem gerenciamento do dono" },
+    { t: "O perfil tem fotos reais da sua empresa?", s: "google", g: "Poucas fotos no perfil" },
+    { t: "Seus clientes deixam avaliações e você responde?", s: "google", g: "Avaliações sem acompanhamento" },
+    { t: "Sua empresa tem site?", s: "site", g: "Sem site" },
+    { t: "Quem chega ao seu perfil ou site chama no WhatsApp com um toque?", s: "whats", g: "WhatsApp difícil de achar" },
+    { t: "Você usa o WhatsApp Business (catálogo, mensagem automática)?", s: "whats", g: "WhatsApp sem recursos comerciais" },
+    { t: "Sua empresa anuncia online ou mantém as redes sociais atualizadas?", s: "anuncios", g: "Sem anúncios nem redes ativas" }
+  ];
+  var quiz = $("quiz"), resp = {};
+  Q.forEach(function (q, i) {
+    var row = h("div", "q"), o = h("div", "opts");
+    row.appendChild(h("b", null, (i + 1) + ". " + q.t));
+    [["sim", "Sim"], ["nao", "Não"]].forEach(function (x) {
+      var r = document.createElement("input"); r.type = "radio"; r.name = "q" + i; r.value = x[0];
+      r.addEventListener("change", function () { resp[i] = x[0]; mostrar(); });
+      var l = document.createElement("label"); l.appendChild(r); l.appendChild(h("span", x[0], x[1])); o.appendChild(l);
+    }); row.appendChild(o); quiz.appendChild(row);
+  });
+  var lab = h("label", "f"); lab.appendChild(h("span", null, "Nome da sua empresa (opcional)"));
+  var inNome = document.createElement("input"); inNome.type = "text"; inNome.maxLength = 80; inNome.autocomplete = "organization"; lab.appendChild(inNome); quiz.appendChild(lab);
+  inNome.addEventListener("input", mostrar);
+  function mostrar() {
+    var feitas = Object.keys(resp).length, box = $("resultado"); box.hidden = feitas < Q.length; if (feitas < Q.length) return;
+    box.textContent = "";
+    var falta = Q.filter(function (q, i) { return resp[i] === "nao"; });
+    if (!falta.length) { box.appendChild(h("b", null, "Sua presença online está bem encaminhada.")); box.appendChild(h("p", null, "Mesmo assim, dá para revisar os detalhes e melhorar os resultados. Quer uma segunda opinião?")); }
+    else {
+      box.appendChild(h("b", null, "Encontramos " + falta.length + (falta.length === 1 ? " ponto" : " pontos") + " para melhorar:"));
+      var ul = h("ul"); falta.forEach(function (q) { ul.appendChild(h("li", null, q.g)); }); box.appendChild(ul);
+    }
+    var servs = []; falta.forEach(function (q) { if (servs.indexOf(q.s) < 0) servs.push(q.s); });
+    var nomes = servs.map(function (s) { return SERV[s].nome; });
+    var msg = "Olá! Fiz a avaliação no site." + (inNome.value.trim() ? " Minha empresa: " + inNome.value.trim() + "." : "") + (nomes.length ? " Preciso de ajuda com: " + nomes.join(", ") + "." : " Quero uma revisão.") + " Podemos conversar?";
+    var a = h("a", "btn wa cta", "Quero ajuda com isso"); a.target = "_blank"; a.rel = "noopener"; a.dataset.msg = msg; box.appendChild(a); ligar();
+  }
+
+  /* Botões de WhatsApp */
+  function ligar() {
+    document.querySelectorAll(".cta").forEach(function (a) {
+      var msg = a.dataset.msg || "Olá! Vi o site de vocês e gostaria de conversar sobre presença digital para a minha empresa.";
+      var l = wa(msg); if (l) { a.href = l; a.removeAttribute("aria-disabled"); } else { a.removeAttribute("href"); a.setAttribute("aria-disabled", "true"); a.hidden = true; }
+    });
+  }
+  ligar();
+  if (!zapOk) { try { console.warn("Configure o número de WhatsApp em config.js (somente dígitos, com 55 e DDD)."); } catch (e) {} }
+})();
+</script>
+</body>
+</html>
