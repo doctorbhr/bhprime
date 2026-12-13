@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://doctorbhr.github.io/bhprime/sitemap.xml
