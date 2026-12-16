@@ -83,6 +83,22 @@ p{margin:0 0 1em}
 @media(min-width:900px){.dois{grid-template-columns:1fr 1fr;gap:64px}}
 .nota{color:var(--suave);font-size:.95rem}
 
+.orcamento-form{max-width:760px;margin-top:24px;padding:24px;background:var(--branco);border:1px solid var(--linha);border-radius:16px}
+.orcamento-campos{display:grid;gap:20px}
+@media(min-width:720px){.orcamento-campos{grid-template-columns:1fr 1fr;gap:20px 24px}}
+.campo{display:grid;gap:8px;margin:0;padding:0;border:0}
+.campo label,.campo legend{font-weight:700}
+.campo input:not([type=radio]),.campo select,.campo textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid #8995AA;border-radius:8px;background:var(--branco);color:var(--tinta);font:inherit}
+.campo textarea{resize:vertical}
+.campo input:focus-visible,.campo select:focus-visible,.campo textarea:focus-visible,.campo input[type=radio]:focus-visible{outline:3px solid var(--ambar);outline-offset:3px}
+.campo-tipo{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.campo-tipo legend{width:100%;margin-bottom:0}
+.campo-tipo label{display:flex;align-items:center;gap:8px;font-weight:400}
+.campo-tipo input{width:18px;height:18px;accent-color:var(--cobalto)}
+.campo-problema{grid-column:1/-1}
+.orcamento-aviso{margin:18px 0;color:#9B1C1C;font-weight:700}
+.orcamento-form button{margin-top:20px;cursor:pointer}
+
 .oferta{border-left:5px solid var(--ambar);background:#FFF8E8;padding:18px 20px;border-radius:0 14px 14px 0;margin:20px 0}
 .oferta-tit{font-family:var(--titulo);font-weight:800;font-size:1.3rem;margin-bottom:.3em;color:var(--noite)}
 

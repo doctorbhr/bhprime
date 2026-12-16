@@ -35,4 +35,45 @@
   atualizar();
   setInterval(atualizar, 30000);
   document.querySelectorAll("[data-ano]").forEach(function (e) { e.textContent = new Date().getFullYear(); });
+
+  var formulario = document.getElementById("form-orcamento");
+  if (formulario) {
+    var servico = document.getElementById("orcamento-servico");
+    var servicoInicial = new URLSearchParams(window.location.search).get("servico");
+    if (servicoInicial && Array.prototype.some.call(servico.options, function (opcao) { return opcao.value === servicoInicial; })) {
+      servico.value = servicoInicial;
+    }
+
+    formulario.addEventListener("submit", function (evento) {
+      evento.preventDefault();
+      var campos = new FormData(formulario);
+      var obrigatorios = formulario.querySelectorAll("[required]");
+      var invalido = Array.prototype.some.call(obrigatorios, function (campo) {
+        return campo.type === "radio"
+          ? !formulario.querySelector('input[name="' + campo.name + '"]:checked')
+          : !campo.value.trim();
+      });
+      var aviso = document.getElementById("orcamento-aviso");
+      aviso.hidden = !invalido;
+      if (invalido) {
+        var primeiroInvalido = Array.prototype.find.call(obrigatorios, function (campo) {
+          return campo.type === "radio"
+            ? !formulario.querySelector('input[name="' + campo.name + '"]:checked')
+            : !campo.value.trim();
+        });
+        if (primeiroInvalido) primeiroInvalido.focus();
+        return;
+      }
+
+      var texto = [
+        "Olá! Gostaria de pedir um orçamento.",
+        "Nome: " + campos.get("nome").trim().replace(/\s+/g, " "),
+        "Atendimento para: " + campos.get("tipo"),
+        "Cidade: " + formulario.querySelector("#orcamento-cidade").selectedOptions[0].textContent,
+        "Serviço: " + servico.selectedOptions[0].textContent,
+        "Problema: " + campos.get("problema").trim().replace(/\s+/g, " ")
+      ].join("\n");
+      window.open("https://wa.me/5562982995578?text=" + encodeURIComponent(texto), "_blank", "noopener,noreferrer");
+    });
+  }
 })();
